@@ -1,0 +1,19 @@
+{
+  "name": "Yiga Oluganda — Learn Luganda",
+  "short_name": "Yiga Oluganda",
+  "description": "A joyful, free way to learn Luganda.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#fffaf0",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
